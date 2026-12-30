@@ -1950,7 +1950,7 @@
                                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                                             "$values": []
                                           },
-                                          "IsExpanded": true,
+                                          "IsExpanded": false,
                                           "Items": {
                                             "$id": "244",
                                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
@@ -2117,7 +2117,7 @@
                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                             "$values": []
                           },
-                          "IsExpanded": false,
+                          "IsExpanded": true,
                           "Items": {
                             "$id": "262",
                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
@@ -2240,7 +2240,7 @@
                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                             "$values": []
                           },
-                          "IsExpanded": false,
+                          "IsExpanded": true,
                           "Items": {
                             "$id": "275",
                             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
